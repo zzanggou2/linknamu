@@ -18,7 +18,7 @@ export default function LinkCard({ id, title, url }: LinkItem) {
         // 가운데 버튼으로 새 탭을 여는 경우
         if (event.button === 1) trackClick();
       }}
-      className="flex min-h-14 w-full items-center justify-center rounded-xl border border-slate-300 bg-white px-5 py-3 text-center font-semibold shadow-xs transition-colors hover:border-sky-500 hover:bg-sky-50 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-sky-600 active:bg-sky-100"
+      className="flex min-h-16 w-full items-center justify-center rounded-2xl border border-white/70 bg-white/45 px-6 py-4 text-center font-semibold shadow-glass backdrop-blur-xl transition duration-200 ease-out hover:bg-white/65 hover:shadow-glass-hover focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-accent active:bg-white/75 motion-safe:hover:-translate-y-0.5 motion-safe:active:translate-y-0"
     >
       {title}
     </a>

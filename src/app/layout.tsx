@@ -17,7 +17,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           precedence="default"
         />
       </head>
-      <body className="min-h-dvh bg-linear-to-b from-slate-50 to-sky-100 text-slate-800 break-keep">
+      <body className="min-h-dvh text-ink break-keep">
         {children}
       </body>
     </html>

@@ -8,21 +8,23 @@ export default function Profile({ name, bio, photo }: ProfileData) {
         <Image
           src={photo}
           alt={`${name} 프로필 사진`}
-          width={112}
-          height={112}
+          width={128}
+          height={128}
           preload
-          className="size-28 rounded-full object-cover ring-6 ring-sky-500/15"
+          // placehold.co는 SVG로 응답하는데, 이미지 최적화는 외부 SVG를 차단하므로 원본을 그대로 쓴다.
+          unoptimized
+          className="size-32 rounded-full border-4 border-white object-cover shadow-portrait"
         />
       ) : (
         <div
           aria-hidden="true"
-          className="grid size-28 place-items-center rounded-full bg-sky-600 text-5xl font-bold text-white ring-6 ring-sky-500/15"
+          className="grid size-32 place-items-center rounded-full border-4 border-white bg-accent text-5xl font-bold text-white shadow-portrait"
         >
           {Array.from(name)[0]}
         </div>
       )}
-      <h1 className="mt-6 text-2xl font-bold tracking-tight">{name}</h1>
-      <p className="mt-2 text-slate-600">{bio}</p>
+      <h1 className="mt-7 text-[1.75rem] leading-tight font-bold tracking-tight">{name}</h1>
+      <p className="mt-3 leading-relaxed text-balance text-ink-soft">{bio}</p>
     </header>
   );
 }
